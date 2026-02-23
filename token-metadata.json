@@ -1,0 +1,10 @@
+{
+  "name": "La Finca Escobar",
+  "symbol": "LFE",
+  "description": "LFE is a community token inspired by La Finca Escobar. Built with care, identity and passion.",
+  "network": "Base",
+  "type": "ERC-20",
+  "logo": "https://raw.githubusercontent.com/lafincaescobar-bot/lfe-token/main/LFE.png",
+  "website": "https://github.com/lafincaescobar-bot/lfe-token",
+  "decimals": 18
+}
